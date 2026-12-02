@@ -17,6 +17,34 @@ import { ProjectEntry } from '../types';
 
 export const projects: ProjectEntry[] = [
     {
+        title: 'TechFlow Task Manager',
+        category: 'systems',
+        description: {
+            pt: 'Sistema web de gerenciamento de tarefas com quadro Kanban, desenvolvido na disciplina de Engenharia de Software da faculdade (UniFECAF) para uma startup de logística fictícia. As tarefas são cadastradas, editadas e movidas entre A Fazer, Em Progresso e Concluído arrastando o cartão; a prioridade (Baixa, Média, Alta e Crítica) aparece pela cor, com as críticas no topo, e o resumo mostra o total por status, as tarefas atrasadas e o percentual concluído. O back-end é uma API REST em Python com Flask e SQLite, e a interface usa HTML, CSS e JavaScript puros. O projeto aplica o processo ágil na prática: cada tarefa é um card do Kanban no GitHub Projects, ligado ao commit que a conclui; os commits seguem o Conventional Commits; testes automatizados e verificação de código rodam no GitHub Actions a cada push; e uma mudança de escopo pedida no meio do projeto (prazo com alerta de atraso) foi registrada, repriorizada e testada. Inclui diagramas UML de casos de uso e de classes.',
+            en: 'A web task management system with a Kanban board, built for the Software Engineering course at college (UniFECAF) for a fictional logistics startup. Tasks are created, edited, and moved between To Do, In Progress, and Done by dragging the card; priority (Low, Medium, High, and Critical) is shown by color, with critical tasks on top, and a summary shows the total per status, overdue tasks, and the percentage completed. The back end is a REST API in Python with Flask and SQLite, and the interface uses plain HTML, CSS, and JavaScript. The project puts the agile process into practice: every task is a Kanban card in GitHub Projects linked to the commit that closes it; commits follow Conventional Commits; automated tests and code checks run on GitHub Actions on every push; and a scope change requested mid-project (due dates with overdue alerts) was logged, reprioritized, and tested. It includes UML use case and class diagrams.',
+        },
+        tech: ['Python', 'Flask', 'SQLite', 'Vanilla JS', 'Pytest', 'Ruff', 'GitHub Actions'],
+        imageUrl: '/assets/techflow-06-sistema-em-execucao.webp',
+        isFeatured: false,
+        impact: { pt: '68 testes automatizados · CI no GitHub Actions', en: '68 automated tests · CI on GitHub Actions' },
+        version: 'v1.0.0',
+        updatedAt: '2026-12-01',
+        githubUrl: 'https://github.com/LeonHauck/techflow-task-manager',
+        linkedinUrl: 'https://www.linkedin.com/in/leon-hauck/',
+        gallery: [
+            '/assets/techflow-06-sistema-em-execucao.webp',
+            '/assets/techflow-01-kanban-planejamento-inicial.webp',
+            '/assets/techflow-02-kanban-em-andamento.webp',
+            '/assets/techflow-03-testes-pytest.webp',
+            '/assets/techflow-04-github-actions-sucesso.webp',
+            '/assets/techflow-05-kanban-mudanca-de-escopo.webp',
+            '/assets/techflow-07-historico-de-commits.webp',
+            '/assets/techflow-08-kanban-final.webp',
+            '/assets/techflow-diagrama-casos-de-uso.webp',
+            '/assets/techflow-diagrama-classes.webp',
+        ],
+    },
+    {
         title: { pt: 'EcoBot: Raízes do Amanhã', en: 'EcoBot: Roots of Tomorrow' },
         category: 'games',
         description: {
